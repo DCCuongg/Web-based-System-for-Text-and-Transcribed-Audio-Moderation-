@@ -1,0 +1,39 @@
+# === BẢO MẬT & API KEYS ===
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# === PYTHON ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.venv/
+env/
+venv/
+.pytest_cache/
+
+# === DATASETS & HEAVY FILES ===
+# Tránh push audio hoặc file dữ liệu lớn lên Git
+benchmarks/datasets/raw_audio/*
+!benchmarks/datasets/raw_audio/.gitkeep
+benchmarks/reports/*.csv
+benchmarks/reports/*.json
+
+# === NODE / FRONTEND ===
+apps/web/node_modules/
+apps/web/dist/
+apps/web/.next/
+.npm
+npm-debug.log*
+
+# === IDE & OS ===
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.DS_Store
+Thumbs.db
