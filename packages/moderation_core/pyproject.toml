@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "moderation_core"
-version = "0.1.0"
+version = "0.2.0"
 description = "Core library for Vietnamese Cyberspace Content Moderation and Rule Engine"
 readme = "README.md"
 requires-python = ">=3.10"
@@ -12,19 +12,23 @@ dependencies = [
     "pydantic>=2.5.0",
     "openai>=1.12.0",
     "tenacity>=8.2.3",
-    "faster-whisper>=0.10.0; extra == 'local-stt'",
-    "tiktoken>=0.6.0"
+    "tiktoken>=0.6.0",
 ]
 
 [project.optional-dependencies]
+gemini = [
+    "google-genai>=1.0.0",
+]
+stt = [
+    "faster-whisper>=0.10.0",
+    "jiwer>=3.0.3",
+]
 dev = [
     "pytest>=7.4.0",
     "scikit-learn>=1.3.0",
     "pandas>=2.1.0",
-    "tqdm>=4.66.0"
-]
-stt = [
-    "faster-whisper>=0.10.0"
+    "tqdm>=4.66.0",
+    "jiwer>=3.0.3",
 ]
 
 [tool.setuptools.packages.find]

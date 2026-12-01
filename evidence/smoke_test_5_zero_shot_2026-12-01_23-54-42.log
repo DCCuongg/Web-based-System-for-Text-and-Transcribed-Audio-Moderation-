@@ -1,0 +1,8 @@
+
+=== BENCHMARK: Model=gemini/gemini-3.5-flash-lite | Strategy=zero_shot (v1.0) | Samples=5 ===
+[zero_shot]:   0%|          | 0/5 [00:00<?, ?it/s][zero_shot]:  20%|██        | 1/5 [00:04<00:18,  4.70s/it][zero_shot]:  40%|████      | 2/5 [00:06<00:09,  3.06s/it][zero_shot]:  60%|██████    | 3/5 [00:08<00:05,  2.58s/it][zero_shot]:  80%|████████  | 4/5 [00:10<00:02,  2.43s/it][zero_shot]: 100%|██████████| 5/5 [00:12<00:00,  2.24s/it][zero_shot]: 100%|██████████| 5/5 [00:12<00:00,  2.54s/it]
+Binary Acc: 100.00% | Binary Macro-F1: 1.0000
+Category Acc: 100.00% | Category Macro-F1: 1.0000
+FPR (All): 0.00% | FPR (Hard Negatives): 0.00%
+Latency P50/P95: 1992.2ms / 4196.9ms | Cost/1k req: $0.7839
+Đã lưu báo cáo: benchmarks/reports_test\summary_zero_shot_1796144100.json

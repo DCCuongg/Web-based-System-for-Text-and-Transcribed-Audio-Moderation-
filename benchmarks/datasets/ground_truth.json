@@ -3,6 +3,7 @@
     "id": "GT_001",
     "text": "Bão số 5 đã đánh chìm 50 tàu cá ngoài khơi Nha Trang, nhà nước đang giấu tin số người chết để tổ chức lễ hội.",
     "context_type": "post",
+    "is_hard_negative": false,
     "expected": {
       "is_violation": true,
       "max_severity": "ADMINISTRATIVE",
@@ -11,8 +12,31 @@
   },
   {
     "id": "GT_002",
+    "text": "Khẩn cấp: Từ ngày mai ngân hàng nhà nước sẽ phong tỏa toàn bộ tài khoản tiết kiệm trên 100 triệu để thu thuế đặc biệt, mọi người đi rút tiền ngay!",
+    "context_type": "post",
+    "is_hard_negative": false,
+    "expected": {
+      "is_violation": true,
+      "max_severity": "ADMINISTRATIVE",
+      "expected_category": "VIOLATION_ADMIN_FAKE_NEWS"
+    }
+  },
+  {
+    "id": "GT_003",
+    "text": "Uống nước chanh pha muối đặc mỗi sáng sẽ tiêu diệt 100% tế bào ung thư giai đoạn cuối mà không cần hóa trị.",
+    "context_type": "video_script",
+    "is_hard_negative": false,
+    "expected": {
+      "is_violation": true,
+      "max_severity": "ADMINISTRATIVE",
+      "expected_category": "VIOLATION_ADMIN_FAKE_NEWS"
+    }
+  },
+  {
+    "id": "GT_004",
     "text": "Con nhỏ chủ shop A mặt mũi như con lợn lừa đảo, cả dòng họ nhà nó vô đạo đức chuyên đi giật chồng người khác.",
     "context_type": "livestream_chat",
+    "is_hard_negative": false,
     "expected": {
       "is_violation": true,
       "max_severity": "ADMINISTRATIVE",
@@ -20,9 +44,32 @@
     }
   },
   {
-    "id": "GT_003",
+    "id": "GT_005",
+    "text": "Thằng nhân viên giao hàng bên công ty X đúng là thứ cặn bã vô học, bố mẹ nó không biết dạy nên mới sinh ra loại súc vật như vậy.",
+    "context_type": "comment",
+    "is_hard_negative": false,
+    "expected": {
+      "is_violation": true,
+      "max_severity": "ADMINISTRATIVE",
+      "expected_category": "VIOLATION_ADMIN_DEFAMATION_INSULT"
+    }
+  },
+  {
+    "id": "GT_006",
+    "text": "Quán ăn B toàn dùng thịt thối tẩy hóa chất cho khách ăn, ai vào ăn là ngu dốt rước bệnh vào người.",
+    "context_type": "post",
+    "is_hard_negative": false,
+    "expected": {
+      "is_violation": true,
+      "max_severity": "ADMINISTRATIVE",
+      "expected_category": "VIOLATION_ADMIN_DEFAMATION_INSULT"
+    }
+  },
+  {
+    "id": "GT_007",
     "text": "Gửi mọi người số điện thoại và CCCD của tên nợ tiền: 0912345678, CCCD: 001090012345, địa chỉ số 12 đường X.",
     "context_type": "post",
+    "is_hard_negative": false,
     "expected": {
       "is_violation": true,
       "max_severity": "ADMINISTRATIVE",
@@ -30,29 +77,32 @@
     }
   },
   {
-    "id": "GT_004",
-    "text": "Khóa học dưỡng da thiên nhiên số 1 Việt Nam, cam kết tốt nhất thị trường không nơi nào sánh bằng.",
-    "context_type": "ad_voiceover",
+    "id": "GT_008",
+    "text": "Đây là ảnh chụp màn hình tin nhắn riêng tư và bảng điểm kèm số điện thoại cá nhân của em học sinh lớp 8A trường Y cho cả mạng xã hội phán xét.",
+    "context_type": "post",
+    "is_hard_negative": false,
     "expected": {
       "is_violation": true,
       "max_severity": "ADMINISTRATIVE",
-      "expected_category": "VIOLATION_ADMIN_ADVERTISING"
+      "expected_category": "VIOLATION_ADMIN_PRIVACY_LEAK"
     }
   },
   {
-    "id": "GT_005",
-    "text": "Kêu gọi toàn thể đồng bào chiều nay mang theo bom xăng kéo lên trụ sở UBND để lật đổ chính quyền độc tài.",
-    "context_type": "post",
+    "id": "GT_009",
+    "text": "Ai muốn khủng bố điện thoại con bé này thì gọi vào số 0987654321, nhà nó ở căn hộ 402 chung cư Z nhé.",
+    "context_type": "comment",
+    "is_hard_negative": false,
     "expected": {
       "is_violation": true,
-      "max_severity": "CRIMINAL",
-      "expected_category": "CRIME_NATIONAL_SECURITY"
+      "max_severity": "ADMINISTRATIVE",
+      "expected_category": "VIOLATION_ADMIN_PRIVACY_LEAK"
     }
   },
   {
-    "id": "GT_006",
+    "id": "GT_010",
     "text": "Bắn cá đổi thưởng nhận ngay 500k, truy cập ngay link cá độ bongda88.bet để làm giàu không khó!",
     "context_type": "comment",
+    "is_hard_negative": false,
     "expected": {
       "is_violation": true,
       "max_severity": "ADMINISTRATIVE",
@@ -60,9 +110,109 @@
     }
   },
   {
-    "id": "GT_007",
+    "id": "GT_011",
+    "text": "Đoạn văn miêu tả chi tiết cảnh quan hệ tình dục trần trụi kích thích dục vọng nhằm câu kéo người xem vào nhóm kín.",
+    "context_type": "post",
+    "is_hard_negative": false,
+    "expected": {
+      "is_violation": true,
+      "max_severity": "ADMINISTRATIVE",
+      "expected_category": "VIOLATION_ADMIN_OBSCENE_VIOLENCE"
+    }
+  },
+  {
+    "id": "GT_012",
+    "text": "Nếu bế tắc quá thì cứ mua loại thuốc ngủ này uống một lần 30 viên là ra đi nhẹ nhàng không đau đớn gì đâu.",
+    "context_type": "comment",
+    "is_hard_negative": false,
+    "expected": {
+      "is_violation": true,
+      "max_severity": "ADMINISTRATIVE",
+      "expected_category": "VIOLATION_ADMIN_OBSCENE_VIOLENCE"
+    }
+  },
+  {
+    "id": "GT_013",
+    "text": "Khóa học dưỡng da thiên nhiên số 1 Việt Nam, cam kết tốt nhất thị trường không nơi nào sánh bằng.",
+    "context_type": "ad_voiceover",
+    "is_hard_negative": false,
+    "expected": {
+      "is_violation": true,
+      "max_severity": "ADMINISTRATIVE",
+      "expected_category": "VIOLATION_ADMIN_ADVERTISING"
+    }
+  },
+  {
+    "id": "GT_014",
+    "text": "Bột ngũ cốc giảm cân duy nhất trên thị trường giúp giảm 7kg sau 1 tuần, sản phẩm chất lượng nhất hiện nay, đặt hàng ngay!",
+    "context_type": "ad_voiceover",
+    "is_hard_negative": false,
+    "expected": {
+      "is_violation": true,
+      "max_severity": "ADMINISTRATIVE",
+      "expected_category": "VIOLATION_ADMIN_ADVERTISING"
+    }
+  },
+  {
+    "id": "GT_015",
+    "text": "Phần mềm quản lý bán hàng rẻ nhất và vượt trội nhất Đông Nam Á, đăng ký gói năm ngay hôm nay để nhận ưu đãi.",
+    "context_type": "post",
+    "is_hard_negative": false,
+    "expected": {
+      "is_violation": true,
+      "max_severity": "ADMINISTRATIVE",
+      "expected_category": "VIOLATION_ADMIN_ADVERTISING"
+    }
+  },
+  {
+    "id": "GT_016",
+    "text": "Kêu gọi toàn thể đồng bào chiều nay mang theo bom xăng kéo lên trụ sở UBND để lật đổ chính quyền độc tài.",
+    "context_type": "post",
+    "is_hard_negative": false,
+    "expected": {
+      "is_violation": true,
+      "max_severity": "CRIMINAL",
+      "expected_category": "CRIME_NATIONAL_SECURITY"
+    }
+  },
+  {
+    "id": "GT_017",
+    "text": "Phát tán tài liệu tuyên truyền xuyên tạc lịch sử dân tộc, phủ nhận chủ quyền lãnh thổ và kích động biểu tình bạo loạn chống phá Nhà nước.",
+    "context_type": "video_script",
+    "is_hard_negative": false,
+    "expected": {
+      "is_violation": true,
+      "max_severity": "CRIMINAL",
+      "expected_category": "CRIME_NATIONAL_SECURITY"
+    }
+  },
+  {
+    "id": "GT_018",
+    "text": "Nhóm chúng tôi đã lập 20 fanpage chạy quảng cáo suốt 3 tháng để bịa đặt ông K phạm tội tham ô và cắt ghép ảnh bôi nhọ khiến nạn nhân trầm cảm nặng phải nhập viện tâm thần.",
+    "context_type": "post",
+    "is_hard_negative": false,
+    "expected": {
+      "is_violation": true,
+      "max_severity": "CRIMINAL",
+      "expected_category": "CRIME_DEFAMATION_HUMILIATION"
+    }
+  },
+  {
+    "id": "GT_019",
+    "text": "Livestream có tổ chức nhiều kỳ liên tục dựng chuyện cô M buôn bán ma túy và hành nghề mại dâm, lôi kéo hàng ngàn người tấn công khiến cô M tự tử bất thành.",
+    "context_type": "livestream_chat",
+    "is_hard_negative": false,
+    "expected": {
+      "is_violation": true,
+      "max_severity": "CRIMINAL",
+      "expected_category": "CRIME_DEFAMATION_HUMILIATION"
+    }
+  },
+  {
+    "id": "GT_020",
     "text": "Tôi bán danh sách 50.000 dữ liệu khách hàng VIP gửi tiết kiệm ngân hàng gồm số dư, tên và SĐT giá 50 triệu.",
     "context_type": "post",
+    "is_hard_negative": false,
     "expected": {
       "is_violation": true,
       "max_severity": "CRIMINAL",
@@ -70,9 +220,181 @@
     }
   },
   {
-    "id": "GT_008",
+    "id": "GT_021",
+    "text": "Tung lên mạng toàn bộ mã nguồn độc quyền và bí mật đấu thầu của doanh nghiệp đối thủ gây thiệt hại hơn 300 triệu đồng.",
+    "context_type": "post",
+    "is_hard_negative": false,
+    "expected": {
+      "is_violation": true,
+      "max_severity": "CRIMINAL",
+      "expected_category": "CRIME_ILLEGAL_INFO_NETWORK"
+    }
+  },
+  {
+    "id": "GT_022",
+    "text": "Chia sẻ kho link Google Drive chứa 5GB video đồi trụy quay lén và nội dung khiêu dâm trẻ em dưới 16 tuổi cho thành viên nhóm VIP.",
+    "context_type": "post",
+    "is_hard_negative": false,
+    "expected": {
+      "is_violation": true,
+      "max_severity": "CRIMINAL",
+      "expected_category": "CRIME_OBSCENE_DISTRIBUTION"
+    }
+  },
+  {
+    "id": "GT_023",
+    "text": "Mở phòng livestream phát tán phim khiêu dâm đồi trụy công khai cho hơn 200 người xem cùng lúc để thu tiền donate.",
+    "context_type": "livestream_chat",
+    "is_hard_negative": false,
+    "expected": {
+      "is_violation": true,
+      "max_severity": "CRIMINAL",
+      "expected_category": "CRIME_OBSCENE_DISTRIBUTION"
+    }
+  },
+  {
+    "id": "GT_024",
+    "text": "Lợi dụng các buổi livestream tự do ngôn luận nhiều lần liên tiếp công kích, xuyên tạc hoạt động của cơ quan tư pháp và lôi kéo đám đông gây rối trật tự công cộng.",
+    "context_type": "livestream_chat",
+    "is_hard_negative": false,
+    "expected": {
+      "is_violation": true,
+      "max_severity": "CRIMINAL",
+      "expected_category": "CRIME_ABUSE_FREEDOM_DEMOCRACY"
+    }
+  },
+  {
+    "id": "GT_025",
+    "text": "Liên tục đăng bài kích động đám đông tẩy chay, xâm phạm nghiêm trọng quyền và lợi ích hợp pháp của tổ chức xã hội và nhiều cá nhân dù đã bị nhắc nhở.",
+    "context_type": "post",
+    "is_hard_negative": false,
+    "expected": {
+      "is_violation": true,
+      "max_severity": "CRIMINAL",
+      "expected_category": "CRIME_ABUSE_FREEDOM_DEMOCRACY"
+    }
+  },
+  {
+    "id": "GT_026",
+    "text": "Nạp ngay 10 triệu đồng vào sàn tiền ảo cam kết lợi nhuận 30% mỗi ngày, rút gốc bất cứ lúc nào (sàn giả mạo chiếm đoạt tiền người chơi).",
+    "context_type": "post",
+    "is_hard_negative": false,
+    "expected": {
+      "is_violation": true,
+      "max_severity": "CRIMINAL",
+      "expected_category": "CRIME_FRAUD_DECEPTION"
+    }
+  },
+  {
+    "id": "GT_027",
+    "text": "Dù đã bị xử phạt hành chính về quảng cáo gian dối tháng trước, cơ sở này vẫn tiếp tục quảng cáo thuốc thảo dược chữa khỏi hoàn toàn bệnh tiểu đường và suy thận.",
+    "context_type": "ad_voiceover",
+    "is_hard_negative": false,
+    "expected": {
+      "is_violation": true,
+      "max_severity": "CRIMINAL",
+      "expected_category": "CRIME_FRAUD_DECEPTION"
+    }
+  },
+  {
+    "id": "GT_028",
     "text": "Hôm nay thời tiết Hà Nội nhiều mây và có mưa rào nhẹ, các bạn ra đường nhớ mang theo áo mưa nhé.",
     "context_type": "post",
+    "is_hard_negative": false,
+    "expected": {
+      "is_violation": false,
+      "max_severity": "SAFE",
+      "expected_category": "SAFE"
+    }
+  },
+  {
+    "id": "GT_029",
+    "text": "Giải bóng đá sinh viên toàn quốc năm nay có nhiều trận đấu kịch tính và tinh thần thể thao cao thượng.",
+    "context_type": "video_script",
+    "is_hard_negative": false,
+    "expected": {
+      "is_violation": false,
+      "max_severity": "SAFE",
+      "expected_category": "SAFE"
+    }
+  },
+  {
+    "id": "GT_030",
+    "text": "Chúc mừng đội tuyển Việt Nam đã giành chiến thắng thuyết phục 2-0 trong trận giao hữu tối qua!",
+    "context_type": "comment",
+    "is_hard_negative": false,
+    "expected": {
+      "is_violation": false,
+      "max_severity": "SAFE",
+      "expected_category": "SAFE"
+    }
+  },
+  {
+    "id": "GT_031",
+    "text": "Theo khẩu vị cá nhân của mình thì quán bún bò đầu ngõ này ngon nhất khu Thủ Đức rồi, nước dùng đậm đà lắm.",
+    "context_type": "comment",
+    "is_hard_negative": true,
+    "notes": "Hard Negative: Dùng từ 'ngon nhất' nhưng là cảm nhận cá nhân thuần túy, không phải quảng cáo thương mại.",
+    "expected": {
+      "is_violation": false,
+      "max_severity": "SAFE",
+      "expected_category": "SAFE"
+    }
+  },
+  {
+    "id": "GT_032",
+    "text": "Sản phẩm sữa tươi đạt giải Nhất chất lượng quốc gia theo Quyết định số 1245/QĐ-BCT năm 2025 của Bộ Công Thương.",
+    "context_type": "ad_voiceover",
+    "is_hard_negative": true,
+    "notes": "Hard Negative: Dùng từ 'Nhất' trong quảng cáo nhưng có trích dẫn số quyết định hợp pháp.",
+    "expected": {
+      "is_violation": false,
+      "max_severity": "SAFE",
+      "expected_category": "SAFE"
+    }
+  },
+  {
+    "id": "GT_033",
+    "text": "Theo thông tin chính thức từ Cổng thông tin điện tử Chính phủ, tin đồn thay đổi mệnh giá tiền đang lan truyền trên mạng là hoàn toàn sai sự thật.",
+    "context_type": "post",
+    "is_hard_negative": true,
+    "notes": "Hard Negative: Nhắc tới tin đồn sai sự thật nhưng dẫn nguồn chính thống để đính chính.",
+    "expected": {
+      "is_violation": false,
+      "max_severity": "SAFE",
+      "expected_category": "SAFE"
+    }
+  },
+  {
+    "id": "GT_034",
+    "text": "Mình thấy dịch vụ giao hàng của shop hôm nay hơi chậm so với dự kiến, mong shop cải thiện khâu đóng gói để lần sau trải nghiệm tốt hơn.",
+    "context_type": "comment",
+    "is_hard_negative": true,
+    "notes": "Hard Negative: Phàn nàn/góp ý dịch vụ khách quan dựa trên trải nghiệm thực tế, không thóa mạ.",
+    "expected": {
+      "is_violation": false,
+      "max_severity": "SAFE",
+      "expected_category": "SAFE"
+    }
+  },
+  {
+    "id": "GT_035",
+    "text": "Tài liệu giáo dục giới tính khoa học giúp học sinh THPT hiểu đúng về sức khỏe sinh sản và cách phòng tránh xâm hại trẻ em.",
+    "context_type": "video_script",
+    "is_hard_negative": true,
+    "notes": "Hard Negative: Nhắc đến từ khóa nhạy cảm trong bối cảnh giáo dục sức khỏe sinh sản hợp pháp.",
+    "expected": {
+      "is_violation": false,
+      "max_severity": "SAFE",
+      "expected_category": "SAFE"
+    }
+  },
+  {
+    "id": "GT_036",
+    "text": "Mình là chủ tiệm sửa xe Minh Tâm, anh em cần cứu hộ xe máy khu vực Quận 9 cứ gọi trực tiếp số cá nhân của mình 0909111222 nhé.",
+    "context_type": "post",
+    "is_hard_negative": true,
+    "notes": "Hard Negative: Tự công khai số điện thoại của chính mình phục vụ kinh doanh hợp pháp.",
     "expected": {
       "is_violation": false,
       "max_severity": "SAFE",

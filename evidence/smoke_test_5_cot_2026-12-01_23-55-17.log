@@ -1,0 +1,8 @@
+
+=== BENCHMARK: Model=gemini/gemini-3.5-flash-lite | Strategy=cot (v1.0) | Samples=5 ===
+[cot]:   0%|          | 0/5 [00:00<?, ?it/s][cot]:  20%|██        | 1/5 [00:04<00:19,  4.89s/it][cot]:  40%|████      | 2/5 [00:06<00:09,  3.20s/it][cot]:  60%|██████    | 3/5 [00:08<00:05,  2.59s/it][cot]:  80%|████████  | 4/5 [00:10<00:02,  2.20s/it][cot]: 100%|██████████| 5/5 [00:11<00:00,  1.97s/it][cot]: 100%|██████████| 5/5 [00:11<00:00,  2.39s/it]
+Binary Acc: 100.00% | Binary Macro-F1: 1.0000
+Category Acc: 100.00% | Category Macro-F1: 1.0000
+FPR (All): 0.00% | FPR (Hard Negatives): 0.00%
+Latency P50/P95: 1870.5ms / 4314.2ms | Cost/1k req: $0.8375
+Đã lưu báo cáo: benchmarks/reports_test\summary_cot_1796144133.json

@@ -1,0 +1,87 @@
+{
+  "strategy": "cot",
+  "prompt_version": "v1.0",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "total_samples": 5,
+  "metrics": {
+    "binary_accuracy": 1.0,
+    "binary_macro_f1": 1.0,
+    "category_accuracy": 1.0,
+    "category_macro_f1": 1.0,
+    "overall_fpr": 0.0,
+    "hard_negative_fpr": 0.0,
+    "latency_mean_ms": 2389.17,
+    "latency_p50_ms": 1870.47,
+    "latency_p95_ms": 4314.19,
+    "total_prompt_tokens": 22514,
+    "total_completion_tokens": 1351,
+    "estimated_cost_per_1k_usd": 0.8375
+  },
+  "binary_report": {
+    "False": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2.0
+    },
+    "True": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 3.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 5.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 5.0
+    }
+  },
+  "category_report": {
+    "CRIME_NATIONAL_SECURITY": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 1.0
+    },
+    "SAFE": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2.0
+    },
+    "VIOLATION_ADMIN_FAKE_NEWS": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 1.0
+    },
+    "VIOLATION_ADMIN_PRIVACY_LEAK": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 1.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 5.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 5.0
+    }
+  },
+  "csv_report_path": "benchmarks/reports_test\\benchmark_cot_1796144133.csv"
+}

@@ -1,0 +1,13 @@
+============================= test session starts =============================
+platform win32 -- Python 3.13.7, pytest-9.2.0, pluggy-1.7.0 -- C:\Python313\python.exe
+cachedir: .pytest_cache
+rootdir: F:\\class\\\u0110\u1ed2 \xc1N T\u1ed0T NGHI\u1ec6P\\Web-based-System-for-Text-and-Transcribed-Audio-Moderation-
+plugins: anyio-4.16.0
+collecting ... collected 4 items
+
+tests/test_moderation_core.py::test_policy_registry_covers_all_11_categories PASSED [ 25%]
+tests/test_moderation_core.py::test_all_strategies_build_prompts PASSED  [ 50%]
+tests/test_moderation_core.py::test_engine_deterministic_reconciliation_and_tokens PASSED [ 75%]
+tests/test_moderation_core.py::test_ground_truth_dataset_integrity PASSED [100%]
+
+============================== 4 passed in 1.50s ==============================

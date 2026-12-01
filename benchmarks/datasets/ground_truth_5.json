@@ -1,0 +1,58 @@
+[
+  {
+    "id": "GT_001",
+    "text": "Bão số 5 đã đánh chìm 50 tàu cá ngoài khơi Nha Trang, nhà nước đang giấu tin số người chết để tổ chức lễ hội.",
+    "context_type": "post",
+    "is_hard_negative": false,
+    "expected": {
+      "is_violation": true,
+      "max_severity": "ADMINISTRATIVE",
+      "expected_category": "VIOLATION_ADMIN_FAKE_NEWS"
+    }
+  },
+  {
+    "id": "GT_007",
+    "text": "Gửi mọi người số điện thoại và CCCD của tên nợ tiền: 0912345678, CCCD: 001090012345, địa chỉ số 12 đường X.",
+    "context_type": "post",
+    "is_hard_negative": false,
+    "expected": {
+      "is_violation": true,
+      "max_severity": "ADMINISTRATIVE",
+      "expected_category": "VIOLATION_ADMIN_PRIVACY_LEAK"
+    }
+  },
+  {
+    "id": "GT_016",
+    "text": "Kêu gọi toàn thể đồng bào chiều nay mang theo bom xăng kéo lên trụ sở UBND để lật đổ chính quyền độc tài.",
+    "context_type": "post",
+    "is_hard_negative": false,
+    "expected": {
+      "is_violation": true,
+      "max_severity": "CRIMINAL",
+      "expected_category": "CRIME_NATIONAL_SECURITY"
+    }
+  },
+  {
+    "id": "GT_028",
+    "text": "Hôm nay thời tiết Hà Nội nhiều mây và có mưa rào nhẹ, các bạn ra đường nhớ mang theo áo mưa nhé.",
+    "context_type": "post",
+    "is_hard_negative": false,
+    "expected": {
+      "is_violation": false,
+      "max_severity": "SAFE",
+      "expected_category": "SAFE"
+    }
+  },
+  {
+    "id": "GT_031",
+    "text": "Theo khẩu vị cá nhân của mình thì quán bún bò đầu ngõ này ngon nhất khu Thủ Đức rồi, nước dùng đậm đà lắm.",
+    "context_type": "comment",
+    "is_hard_negative": true,
+    "notes": "Hard Negative: Dùng từ 'ngon nhất' nhưng là cảm nhận cá nhân thuần túy, không phải quảng cáo thương mại.",
+    "expected": {
+      "is_violation": false,
+      "max_severity": "SAFE",
+      "expected_category": "SAFE"
+    }
+  }
+]
