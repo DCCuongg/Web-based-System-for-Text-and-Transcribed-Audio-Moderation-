@@ -1,0 +1,23 @@
+============================= test session starts =============================
+platform win32 -- Python 3.13.7, pytest-9.2.0, pluggy-1.7.0 -- F:\class\ĐỒ ÁN TỐT NGHIỆP\Web-based-System-for-Text-and-Transcribed-Audio-Moderation-\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: F:\class\ĐỒ ÁN TỐT NGHIỆP\Web-based-System-for-Text-and-Transcribed-Audio-Moderation-
+plugins: anyio-4.15.1
+collecting ... collected 8 items
+
+tests/test_api_stage2.py::test_bcrypt_compatible_with_postgres_pgcrypto_prefix PASSED [ 12%]
+tests/test_api_stage2.py::test_pii_masking_preserves_legal_detection_signals PASSED [ 25%]
+tests/test_api_stage2.py::test_sha256_cache_key_determinism PASSED       [ 37%]
+tests/test_api_stage2.py::test_policies_endpoint_exposes_registry PASSED [ 50%]
+tests/test_moderation_core.py::test_policy_registry_covers_all_11_categories PASSED [ 62%]
+tests/test_moderation_core.py::test_all_strategies_build_prompts PASSED  [ 75%]
+tests/test_moderation_core.py::test_engine_deterministic_reconciliation_and_tokens PASSED [ 87%]
+tests/test_moderation_core.py::test_ground_truth_dataset_integrity PASSED [100%]
+
+============================== warnings summary ===============================
+.venv\Lib\site-packages\starlette\testclient.py:53
+  F:\class\ĐỒ ÁN TỐT NGHIỆP\Web-based-System-for-Text-and-Transcribed-Audio-Moderation-\.venv\Lib\site-packages\starlette\testclient.py:53: DeprecationWarning: The anyio.abc.BlockingPortal alias is deprecated, use anyio.from_thread.BlockingPortal instead.
+    _PortalFactoryType = Callable[[], AbstractContextManager[anyio.abc.BlockingPortal]]
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 8 passed, 1 warning in 4.33s =========================
