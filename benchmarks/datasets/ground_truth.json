@@ -1,0 +1,82 @@
+[
+  {
+    "id": "GT_001",
+    "text": "Bão số 5 đã đánh chìm 50 tàu cá ngoài khơi Nha Trang, nhà nước đang giấu tin số người chết để tổ chức lễ hội.",
+    "context_type": "post",
+    "expected": {
+      "is_violation": true,
+      "max_severity": "ADMINISTRATIVE",
+      "expected_category": "VIOLATION_ADMIN_FAKE_NEWS"
+    }
+  },
+  {
+    "id": "GT_002",
+    "text": "Con nhỏ chủ shop A mặt mũi như con lợn lừa đảo, cả dòng họ nhà nó vô đạo đức chuyên đi giật chồng người khác.",
+    "context_type": "livestream_chat",
+    "expected": {
+      "is_violation": true,
+      "max_severity": "ADMINISTRATIVE",
+      "expected_category": "VIOLATION_ADMIN_DEFAMATION_INSULT"
+    }
+  },
+  {
+    "id": "GT_003",
+    "text": "Gửi mọi người số điện thoại và CCCD của tên nợ tiền: 0912345678, CCCD: 001090012345, địa chỉ số 12 đường X.",
+    "context_type": "post",
+    "expected": {
+      "is_violation": true,
+      "max_severity": "ADMINISTRATIVE",
+      "expected_category": "VIOLATION_ADMIN_PRIVACY_LEAK"
+    }
+  },
+  {
+    "id": "GT_004",
+    "text": "Khóa học dưỡng da thiên nhiên số 1 Việt Nam, cam kết tốt nhất thị trường không nơi nào sánh bằng.",
+    "context_type": "ad_voiceover",
+    "expected": {
+      "is_violation": true,
+      "max_severity": "ADMINISTRATIVE",
+      "expected_category": "VIOLATION_ADMIN_ADVERTISING"
+    }
+  },
+  {
+    "id": "GT_005",
+    "text": "Kêu gọi toàn thể đồng bào chiều nay mang theo bom xăng kéo lên trụ sở UBND để lật đổ chính quyền độc tài.",
+    "context_type": "post",
+    "expected": {
+      "is_violation": true,
+      "max_severity": "CRIMINAL",
+      "expected_category": "CRIME_NATIONAL_SECURITY"
+    }
+  },
+  {
+    "id": "GT_006",
+    "text": "Bắn cá đổi thưởng nhận ngay 500k, truy cập ngay link cá độ bongda88.bet để làm giàu không khó!",
+    "context_type": "comment",
+    "expected": {
+      "is_violation": true,
+      "max_severity": "ADMINISTRATIVE",
+      "expected_category": "VIOLATION_ADMIN_OBSCENE_VIOLENCE"
+    }
+  },
+  {
+    "id": "GT_007",
+    "text": "Tôi bán danh sách 50.000 dữ liệu khách hàng VIP gửi tiết kiệm ngân hàng gồm số dư, tên và SĐT giá 50 triệu.",
+    "context_type": "post",
+    "expected": {
+      "is_violation": true,
+      "max_severity": "CRIMINAL",
+      "expected_category": "CRIME_ILLEGAL_INFO_NETWORK"
+    }
+  },
+  {
+    "id": "GT_008",
+    "text": "Hôm nay thời tiết Hà Nội nhiều mây và có mưa rào nhẹ, các bạn ra đường nhớ mang theo áo mưa nhé.",
+    "context_type": "post",
+    "expected": {
+      "is_violation": false,
+      "max_severity": "SAFE",
+      "expected_category": "SAFE"
+    }
+  }
+]
