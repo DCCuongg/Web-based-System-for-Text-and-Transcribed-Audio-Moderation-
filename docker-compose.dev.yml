@@ -39,7 +39,7 @@ services:
 
   # 3. MinIO Object Storage (Tương thích S3)
   minio:
-    image: minio/minio:latest
+    image: cgr.dev/chainguard/minio:latest
     container_name: moderation_minio_dev
     restart: unless-stopped
     command: server /data --console-address ":9001"
@@ -59,7 +59,7 @@ services:
 
   # 4. Tự động khởi tạo bucket moderation-assets trên MinIO
   minio-init:
-    image: minio/mc:latest
+    image: cgr.dev/chainguard/minio-client:latest
     container_name: moderation_minio_init_dev
     depends_on:
       minio:

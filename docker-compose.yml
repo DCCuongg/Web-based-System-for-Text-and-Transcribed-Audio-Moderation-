@@ -35,7 +35,7 @@ services:
       retries: 5
 
   minio:
-    image: minio/minio:latest
+    image: cgr.dev/chainguard/minio:latest
     container_name: moderation_minio
     restart: unless-stopped
     command: server /data --console-address ":9001"
@@ -48,19 +48,22 @@ services:
     volumes:
       - minio_data:/data
     healthcheck:
-      test: [ "CMD", "mc", "ready", "local" ]
-      interval: 5s
+      test: [ "CMD", "minio", "--version" ]
+      interval: 10s
       timeout: 5s
       retries: 5
 
+  # Tùy chọn: nếu backend (apps/api) chưa tự tạo bucket thì mới cần service này.
+  # Nếu dùng cgr.dev/chainguard/minio-client không kéo được thì comment service này
+  # rồi tạo bucket thủ công qua http://localhost:9001.
   minio-init:
-    image: minio/mc:latest
+    image: cgr.dev/chainguard/minio-client:latest
     depends_on:
       minio:
         condition: service_healthy
-    entrypoint: >
-      /bin/sh -c " mc alias set local http://minio:9000 ${MINIO_ACCESS_KEY:-minioadmin} ${MINIO_SECRET_KEY:-minioadmin} && mc mb -p local/${MINIO_BUCKET_NAME:-moderation-assets} || true && exit 0 "
-
+    environment:
+      MC_HOST_local: http://${MINIO_ACCESS_KEY:-minioadmin}:${MINIO_SECRET_KEY:-minioadmin}@minio:9000
+    command: [ "mb", "--ignore-existing", "local/${MINIO_BUCKET_NAME:-moderation-assets}" ]
   api:
     build:
       context: .
