@@ -9,7 +9,7 @@ WORKDIR /app
 # Cài đặt thư viện lõi moderation_core ở chế độ editable trước
 COPY packages/moderation_core /app/packages/moderation_core
 RUN pip install --no-cache-dir --upgrade pip && \
-  pip install --no-cache-dir -e /app/packages/moderation_core
+  pip install --no-cache-dir -e "/app/packages/moderation_core[stt]"
 
 # Cài đặt dependencies của Web Backend API & Celery Worker
 COPY apps/api/requirements.txt /app/apps/api/requirements.txt

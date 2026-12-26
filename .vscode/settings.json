@@ -1,0 +1,10 @@
+{
+  "python.analysis.extraPaths": [
+    "./packages/moderation_core"
+  ],
+  "cSpell.words": [
+    "openai",
+    "jiwer",
+    "sqlalchemy"
+  ]
+}

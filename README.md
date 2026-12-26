@@ -142,38 +142,13 @@ ai-moderation-system/
 
 ### Bước 1: Cấu hình biến môi trường
 Sao chép tệp `.env.example` thành `.env` và điền các khóa API cần thiết:
-
-```bash
-cp .env.example .env
-```
-
-Nội dung tệp `.env`:
-```env
-# AI Provider API Keys
-OPENAI_API_KEY=your_openai_api_key_here
-GEMINI_API_KEY=your_gemini_api_key_here
-
-# Database & Object Storage (Production / Web App)
-DATABASE_URL=postgresql+asyncpg://user:password@localhost:5432/moderation_db
-MINIO_ENDPOINT=localhost:9000
-MINIO_ACCESS_KEY=minioadmin
-MINIO_SECRET_KEY=minioadmin
-
-# Celery & Redis
-REDIS_URL=redis://localhost:6379/0
-
-# App Settings
-ENVIRONMENT=development
-```
-
 ### Bước 2: Khởi tạo môi trường Python & cài đặt thư viện lõi
-
 ```bash
 # 1. Tạo và kích hoạt môi trường ảo
 python -m venv .venv
 
-# Trên Linux/macOS:
-source .venv/bin/activate
+# Trên Linux/macOS/Git Bash (Windows):
+source .venv/bin/activate        # Git Bash Windows: source .venv/Scripts/activate
 set -a && source .env && set +a
 # Trên Windows (PowerShell):
 # .venv\Scripts\Activate.ps1
@@ -184,11 +159,8 @@ pip install --upgrade pip setuptools wheel
 # 3. Cài đặt thư viện lõi moderation_core ở chế độ editable (-e)
 pip install -e packages/moderation_core
 
-# 4. Cài đặt thư viện phục vụ thực nghiệm & đánh giá (Benchmarking)
-pip install pandas scikit-learn jiwer tiktoken matplotlib
-
-# 5. Cài đặt thư viện cho Web Backend API
-pip install fastapi uvicorn sqlalchemy asyncpg celery redis minio python-multipart
+# 4. Cài đặt toàn bộ thư viện từ requirements.txt
+pip install -r requirements.txt
 ```
 
 ### Bước 3: Chạy kiểm thử đánh giá chiến lược Prompt (Benchmark)

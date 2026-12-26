@@ -118,7 +118,15 @@ def execute_cell_moderation_sync(
                     raise ValueError("Ô AUDIO thiếu đường dẫn tệp trên Object Storage.")
                 tmp_audio_path = storage_service.download_to_temp_file(cell.storage_uri)
                 try:
-                    stt = SpeechToTextService(mode=settings.STT_MODE, model_size=settings.STT_MODEL_SIZE)
+                    stt = SpeechToTextService(
+                        mode=settings.STT_MODE,
+                        model_size=settings.STT_MODEL_SIZE,
+                        device=settings.STT_DEVICE,
+                        compute_type=settings.STT_COMPUTE_TYPE,
+                        cpu_threads=settings.STT_CPU_THREADS,
+                        beam_size=settings.STT_BEAM_SIZE,
+                        vad_filter=settings.STT_VAD_FILTER,
+                    )
                     full_text = stt.transcribe(tmp_audio_path, language="vi")
                 finally:
                     if os.path.exists(tmp_audio_path):
