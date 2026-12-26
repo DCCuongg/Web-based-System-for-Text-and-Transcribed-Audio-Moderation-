@@ -1,6 +1,7 @@
 from typing import Dict, Type
 from moderation_core.strategies.base import BasePromptStrategy
 from moderation_core.strategies.cot import ChainOfThoughtStrategy
+from moderation_core.strategies.cot_v2 import ReasoningFirstCoTStrategy
 from moderation_core.strategies.few_shot import FewShotStrategy
 from moderation_core.strategies.zero_shot import ZeroShotStrategy
 
@@ -8,6 +9,7 @@ STRATEGY_REGISTRY: Dict[str, Type[BasePromptStrategy]] = {
     "zero_shot": ZeroShotStrategy,
     "few_shot": FewShotStrategy,
     "cot": ChainOfThoughtStrategy,
+    "cot_v2": ReasoningFirstCoTStrategy,
 }
 
 
@@ -25,6 +27,7 @@ __all__ = [
     "ZeroShotStrategy",
     "FewShotStrategy",
     "ChainOfThoughtStrategy",
+    "ReasoningFirstCoTStrategy",
     "STRATEGY_REGISTRY",
     "get_strategy",
 ]

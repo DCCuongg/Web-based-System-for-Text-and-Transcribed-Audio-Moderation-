@@ -65,6 +65,9 @@ class ModerationResult(BaseModel):
         default=SuggestedAction.ALLOW.value,
         description="Đề xuất hành động: ALLOW, WARNING_BANNER, AGE_GATE_18, ESCALATE_HUMAN_REVIEW, BLOCK_AND_REPORT",
     )
+    reasoning_steps: Optional[Dict[str, Any]] = Field(
+        default=None, description="Các bước suy luận trung gian (CoT reasoning-first)"
+    )
     analysis_summary: Optional[str] = Field(
         default=None, description="Tóm tắt lập luận kiểm duyệt tổng thể (hữu ích cho cả nội dung SAFE)"
     )

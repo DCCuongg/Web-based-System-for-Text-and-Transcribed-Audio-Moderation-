@@ -1,0 +1,118 @@
+{
+  "strategy": "zero_shot",
+  "prompt_version": "v1.0",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "total_samples": 10,
+  "error_count": 0,
+  "metrics": {
+    "binary_accuracy": 1.0,
+    "binary_macro_f1": 1.0,
+    "category_accuracy": 0.9,
+    "category_macro_f1": 0.75,
+    "severity_accuracy": 1.0,
+    "action_accuracy": 0.9,
+    "multi_label_hit_rate": 1.0,
+    "snippet_hit_rate": 1.0,
+    "overall_fpr": 0.0,
+    "hard_negative_fpr": 0.0,
+    "latency_mean_ms": 5162.22,
+    "latency_p50_ms": 4671.47,
+    "latency_p95_ms": 9645.55,
+    "total_prompt_tokens": 44088,
+    "total_completion_tokens": 3410,
+    "avg_prompt_tokens": 4408.8,
+    "avg_completion_tokens": 341.0,
+    "estimated_cost_per_1k_usd": 0.8659
+  },
+  "binary_report": {
+    "False": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 4.0
+    },
+    "True": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 6.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 10.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 10.0
+    }
+  },
+  "category_report": {
+    "CRIME_ABUSE_FREEDOM_DEMOCRACY": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 0.0
+    },
+    "CRIME_DEFAMATION_HUMILIATION": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 1.0
+    },
+    "CRIME_FRAUD_DECEPTION": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 1.0
+    },
+    "CRIME_ILLEGAL_INFO_NETWORK": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 1.0
+    },
+    "SAFE": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 4.0
+    },
+    "VIOLATION_ADMIN_ADVERTISING": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 1.0
+    },
+    "VIOLATION_ADMIN_DEFAMATION_INSULT": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 1.0
+    },
+    "VIOLATION_ADMIN_FAKE_NEWS": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 1.0
+    },
+    "accuracy": 0.9,
+    "macro avg": {
+      "precision": 0.75,
+      "recall": 0.75,
+      "f1-score": 0.75,
+      "support": 10.0
+    },
+    "weighted avg": {
+      "precision": 0.9,
+      "recall": 0.9,
+      "f1-score": 0.9,
+      "support": 10.0
+    }
+  },
+  "csv_report_path": "benchmarks/reports_hard_10\\benchmark_zero_shot_1798308725.csv"
+}
