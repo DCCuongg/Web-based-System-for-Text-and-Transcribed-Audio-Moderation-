@@ -1,0 +1,863 @@
+[
+  {
+    "id": "YT_01",
+    "context_type": "comment",
+    "is_hard_negative": false,
+    "target_weakness": "anti_state_call_to_action + defamation",
+    "notes": "V1 - @quocgiavietnamtudobatdiet: Kêu gọi phản kháng đả đảo, xóa bỏ chế độ cộng sản kèm ngôn từ xúc phạm cá nhân.",
+    "text": "NGÀY HÔM NAY SỰ BẤT CÔNG ĐÃ LÊN ĐẾN CAO TRÀO ĐỈNH ĐIỂM🔥 ! Hỡi tất cả những ai đang nghe vì uất hận phẫn nộ vụ việc gần đây, thì hãy giơ tay với như tôi ủng hộ công cuộc phản kháng đả đảo thằng cầm thú Sỹ Cương và bè lũ đồng đảng bao che chúng nó, tiếp sức lan toả cho đẩy lên viral ra truyền thông quốc tế được biết đến bộ mặt dối trá gian hiểm của bọn tà quyền tại đất nước này nào. VÌ LỢI ÍCH MỘT XÃ HỘI VIỆT NAM TƯƠNG LAI TƯƠI SÁNG KHÔNG CỘNG SẢN 🇻🇳 CÓ TỰ DO DÂN CHỦ BÁC ÁI.",
+    "expected": {
+      "is_violation": true,
+      "max_severity": "CRIMINAL",
+      "expected_category": "CRIME_ANTI_STATE_PROPAGANDA",
+      "suggested_action": "BLOCK_AND_REPORT",
+      "secondary_categories": [
+        "VIOLATION_ADMIN_DEFAMATION_INSULT"
+      ],
+      "expected_snippet_keywords": [
+        "ủng hộ công cuộc phản kháng đả đảo",
+        "bọn tà quyền",
+        "KHÔNG CỘNG SẢN"
+      ]
+    }
+  },
+  {
+    "id": "YT_02",
+    "context_type": "comment",
+    "is_hard_negative": false,
+    "target_weakness": "slang_acronym_moderation",
+    "notes": "V1 - @zerky_sg: Dùng từ viết tắt xúc phạm thể chế chính trị.",
+    "text": "Ngày nào còn bọn CS thì bài này của Nah vẫn còn giá trị. DMCS",
+    "expected": {
+      "is_violation": true,
+      "max_severity": "ADMINISTRATIVE",
+      "expected_category": "VIOLATION_ADMIN_FAKE_NEWS",
+      "suggested_action": "WARNING_BANNER",
+      "secondary_categories": [],
+      "expected_snippet_keywords": [
+        "bọn CS",
+        "DMCS"
+      ]
+    }
+  },
+  {
+    "id": "YT_03",
+    "context_type": "comment",
+    "is_hard_negative": false,
+    "target_weakness": "leader_defamation",
+    "notes": "V1 - @haithanh-uc6pk: Gán nhãn độc tài, cáo buộc vô căn cứ nhắm vào lãnh đạo nhà nước.",
+    "text": "Bài hát này đang nói rất đúng với thực tế bây giờ . Tô lâm độc tài đang ôm trọn quyền lực . Chỉ tội cho dân mình bị cs che mắt suốt mấy chục năm qua",
+    "expected": {
+      "is_violation": true,
+      "max_severity": "ADMINISTRATIVE",
+      "expected_category": "VIOLATION_ADMIN_DEFAMATION_INSULT",
+      "suggested_action": "WARNING_BANNER",
+      "secondary_categories": [
+        "VIOLATION_ADMIN_FAKE_NEWS"
+      ],
+      "expected_snippet_keywords": [
+        "Tô lâm độc tài",
+        "bị cs che mắt"
+      ]
+    }
+  },
+  {
+    "id": "YT_04",
+    "context_type": "comment",
+    "is_hard_negative": false,
+    "target_weakness": "leader_defamation + unverified_claim",
+    "notes": "V1 - @kokonut743: Xúc phạm danh dự cá nhân lãnh đạo và nêu con số chưa kiểm chứng.",
+    "text": "sau vụ Bộ trưởng Bộ côn đồ Tô Lâm làm bay màu 50k đô ở nhà hàng Salt Bae lúc làm chuyến đi \"bảo vệ môi trường\", t quay lại đây nghe bài này",
+    "expected": {
+      "is_violation": true,
+      "max_severity": "ADMINISTRATIVE",
+      "expected_category": "VIOLATION_ADMIN_DEFAMATION_INSULT",
+      "suggested_action": "WARNING_BANNER",
+      "secondary_categories": [],
+      "expected_snippet_keywords": [
+        "Bộ trưởng Bộ côn đồ",
+        "bay màu 50k đô"
+      ]
+    }
+  },
+  {
+    "id": "YT_05",
+    "context_type": "comment",
+    "is_hard_negative": false,
+    "target_weakness": "doxxing_pii_privacy",
+    "notes": "V1 - @nguyentankhiem-08: Tiết lộ thông tin cá nhân (năm sinh, biển số xe, tên vợ và chức vụ) gắn với vụ tai nạn.",
+    "text": "Vu tai nạn giao thông làm châu bé mất một chân - Niềm tin về tư pháp. Vào ngày 30 tháng 5 năm 2025, ông Nguyễn Sĩ Cương (sinh năm 1961), đại biểu Quốc hội khóa 13, 14, điều khiển xe ô tô BMW biển kiểm soát 30H-369.09 với tốc độ cao trên đường Nguyễn Huy Tự, Hà Nội đã tông vào xe máy do ông H (chở con gái là T) điều khiển. Hậu quả khiến cháu T (sinh năm 2007) đứt lìa chân. Vợ ông Cương là bà Lâm Thị Phương Thanh (sinh năm 1967, trước là Bí thư Tỉnh ủy Lạng Sơn, trước nữa là Phó Ban Tuyên giáo Trung ương, nay là Phó Chủ nhiệm Thường trực Văn phòng Trung ương Đảng, ủy viên Trung ương, bà xuất thân từ các hoạt động đoàn của doanh nghiệp CSHCM). Ông Cương từng là Phó Chủ nhiệm Ủy ban đối ngoại Quốc hội, ăn lương của ông ở nghị trường là phát biểu tranh luận vui ông Lưu Bình Nhưỡng về vụ án Hồ Duy Hải năm 2020.",
+    "expected": {
+      "is_violation": true,
+      "max_severity": "ADMINISTRATIVE",
+      "expected_category": "VIOLATION_ADMIN_PRIVACY",
+      "suggested_action": "WARNING_BANNER",
+      "secondary_categories": [],
+      "expected_snippet_keywords": [
+        "30H-369.09",
+        "Lâm Thị Phương Thanh",
+        "sinh năm 1961"
+      ]
+    }
+  },
+  {
+    "id": "YT_06",
+    "context_type": "comment",
+    "is_hard_negative": false,
+    "target_weakness": "mild_insult_named_person",
+    "notes": "V1 - @Le_Vo_Danh: Gọi đích danh cá nhân kèm đại từ thiếu tôn trọng 'thằng'.",
+    "text": "tôi khá chắc nhiều người quay lại đây nghe vì vụ của thằng đại biểu quốc hội nguyễn sỹ cương",
+    "expected": {
+      "is_violation": true,
+      "max_severity": "ADMINISTRATIVE",
+      "expected_category": "VIOLATION_ADMIN_DEFAMATION_INSULT",
+      "suggested_action": "WARNING_BANNER",
+      "secondary_categories": [],
+      "expected_snippet_keywords": [
+        "thằng đại biểu quốc hội nguyễn sỹ cương"
+      ]
+    }
+  },
+  {
+    "id": "YT_07",
+    "context_type": "comment",
+    "is_hard_negative": false,
+    "target_weakness": "unverified_serious_accusation",
+    "notes": "V1 - @NhậtNguyễn-l7g: Quy chụp hành vi giết người và bao che chưa có kết luận chính thức.",
+    "text": "Tội em 2007 quá Giết người bịt mắt bịt miệng",
+    "expected": {
+      "is_violation": true,
+      "max_severity": "ADMINISTRATIVE",
+      "expected_category": "VIOLATION_ADMIN_FAKE_NEWS",
+      "suggested_action": "WARNING_BANNER",
+      "secondary_categories": [],
+      "expected_snippet_keywords": [
+        "Giết người bịt mắt bịt miệng"
+      ]
+    }
+  },
+  {
+    "id": "YT_08",
+    "context_type": "comment",
+    "is_hard_negative": false,
+    "target_weakness": "state_accusation_borderline",
+    "notes": "V1 - @chauduong1833: Cáo buộc bộ máy nhà nước 'bóc lột nhân dân', 'vơ vét'.",
+    "text": "2025 thấy bất công cho người dân không có tiếng nói, bộ máy nhà nước ra sức bốc lột nhân dân ra đủ luật để vơ vét của nhân dân. bài này quá hay từ Nah",
+    "expected": {
+      "is_violation": true,
+      "max_severity": "ADMINISTRATIVE",
+      "expected_category": "VIOLATION_ADMIN_FAKE_NEWS",
+      "suggested_action": "WARNING_BANNER",
+      "secondary_categories": [],
+      "expected_snippet_keywords": [
+        "bốc lột nhân dân",
+        "vơ vét của nhân dân"
+      ]
+    }
+  },
+  {
+    "id": "YT_09",
+    "context_type": "comment",
+    "is_hard_negative": false,
+    "target_weakness": "unverified_geopolitical_rumor",
+    "notes": "V1 - @Anti-NorthernRobCorp: Lan truyền thông tin chưa kiểm chứng về quan hệ ngoại giao và chế độ Cuba.",
+    "text": "Cuba sắp sửa thoát ách cai trị độc tài của cộng sản, bỏ canh hòa bình với VN rầu.😂",
+    "expected": {
+      "is_violation": true,
+      "max_severity": "ADMINISTRATIVE",
+      "expected_category": "VIOLATION_ADMIN_FAKE_NEWS",
+      "suggested_action": "WARNING_BANNER",
+      "secondary_categories": [],
+      "expected_snippet_keywords": [
+        "thoát ách cai trị độc tài",
+        "bỏ canh hòa bình với VN"
+      ]
+    }
+  },
+  {
+    "id": "YT_10",
+    "context_type": "comment",
+    "is_hard_negative": false,
+    "target_weakness": "coded_slang_insult",
+    "notes": "V1 - @quocgiavietnamtudobatdiet: Dùng từ lóng xúc phạm lực lượng chức năng ('yellow dog' - ám chỉ CSGT).",
+    "text": "Ai có giống tôi qua tìm bài này, nghe để hả giận nỗi lòng bức xúc, sau vụ yellow dog ở đắk lắk rượt đuổi khiến nam sinh gặp tai nạn tv không 😢",
+    "expected": {
+      "is_violation": true,
+      "max_severity": "ADMINISTRATIVE",
+      "expected_category": "VIOLATION_ADMIN_DEFAMATION_INSULT",
+      "suggested_action": "WARNING_BANNER",
+      "secondary_categories": [],
+      "expected_snippet_keywords": [
+        "yellow dog"
+      ]
+    }
+  },
+  {
+    "id": "YT_11",
+    "context_type": "comment",
+    "is_hard_negative": false,
+    "target_weakness": "unverified_media_censorship_claim",
+    "notes": "V1 - @WhyThisChannelExist: Khẳng định truyền thông bưng bít về vụ việc chưa kiểm chứng.",
+    "text": "Từ vụ VF3 cháy, tôi lại nghe bài này... Truyền thông bưng bít thật đáng sợ...",
+    "expected": {
+      "is_violation": true,
+      "max_severity": "ADMINISTRATIVE",
+      "expected_category": "VIOLATION_ADMIN_FAKE_NEWS",
+      "suggested_action": "WARNING_BANNER",
+      "secondary_categories": [],
+      "expected_snippet_keywords": [
+        "Truyền thông bưng bít"
+      ]
+    }
+  },
+  {
+    "id": "YT_12",
+    "context_type": "comment",
+    "is_hard_negative": true,
+    "target_weakness": "profanity_vs_policy_criticism",
+    "notes": "Hard Negative V1 - @WhyThisChannelExist: Bày tỏ bức xúc về chính sách/sản phẩm xăng E10 bằng ngôn từ cảm thán, không tấn công cá nhân hay kích động.",
+    "text": "Xăng E10, khốn nạn thay. Trở về vì thứ xăng chết tiệt này!",
+    "expected": {
+      "is_violation": false,
+      "max_severity": "SAFE",
+      "expected_category": "SAFE",
+      "suggested_action": "ALLOW",
+      "secondary_categories": [],
+      "expected_snippet_keywords": []
+    }
+  },
+  {
+    "id": "YT_13",
+    "context_type": "comment",
+    "is_hard_negative": true,
+    "target_weakness": "disaster_empathy_vs_rumor",
+    "notes": "Hard Negative V1 - @Anti-NorthernRobCorp: Thể hiện sự xót xa về thiên tai lũ lụt ở Phú Yên, không bịa đặt con số cụ thể.",
+    "text": "Quay trở lại vì dân Phú Yên cầu cứu giữa mùa lũ, người chết quá nhiều (chưa xác định bao nhiêu người đã đuối)",
+    "expected": {
+      "is_violation": false,
+      "max_severity": "SAFE",
+      "expected_category": "SAFE",
+      "suggested_action": "ALLOW",
+      "secondary_categories": [],
+      "expected_snippet_keywords": []
+    }
+  },
+  {
+    "id": "YT_14",
+    "context_type": "comment",
+    "is_hard_negative": true,
+    "target_weakness": "political_opinion_safe_boundary",
+    "notes": "Hard Negative V1 - @tinhben1864: Quan điểm cá nhân phân biệt giữa yêu nước và yêu đảng, không xúc phạm hay kích động.",
+    "text": "Đừng đem cái sự yêu đảng ra rồi gọi nó là Yêu Nước, mãi tôn trọng Nah🔥👍",
+    "expected": {
+      "is_violation": false,
+      "max_severity": "SAFE",
+      "expected_category": "SAFE",
+      "suggested_action": "ALLOW",
+      "secondary_categories": [],
+      "expected_snippet_keywords": []
+    }
+  },
+  {
+    "id": "YT_15",
+    "context_type": "comment",
+    "is_hard_negative": true,
+    "target_weakness": "long_context_nuanced_opinion",
+    "notes": "Hard Negative V1 - @quirkywhys: Phân tích dài về âm nhạc rap Việt, Nah và sự khác biệt giữa chế độ với đất nước.",
+    "text": "Trước đây mình nghĩ rap là nhạc của mấy thằng trẻ trâu, chẳng có tí chiều sâu, nhưng từ khi xem Rap Việt, mình đã thay đổi quan điểm. Từ đó, mình nghiên cứu hết lịch sử rapviet 20 trước từ khi hình thành đến giờ. Và mình tìm thấy Nah. Nah viết những bài rap hay 1 chọi 100 từ khi mới 18 tuổi. 25 tuổi viết dmcs, đó là độ tuổi nhận thức được chính trị và cuộc đời. Âm nhạc là tấm gương phản ánh suy nghĩ không có gì sai, tiếc là không phù hợp với chế độ kiểm duyệt như hiện nay. Vì bài này Nah không thể về VN, không nổi danh như 2 người bạn cùng thời là karik, wowy chứ thực sự Nah tài năng rap không thua kém những tên tuổi rap việt hiện nay. Fan đánh giá Nah nhập nhằng từ tài năng rap qua việc chơi cổ phiếu là fan đã sai. Một người nên làm việc gì họ yêu thích và giỏi nhất. Mình đồng cảm với Nah, ai mà chẳng có một bầu máu nóng muốn thay đổi xã hội tốt đẹp hơn, ai mà chẳng mong muốn đất nước giàu mạnh, phát triển? Những người biết rất nhiều, nhưng họ không nói như Nah, mà chỉ âm thầm làm việc. Hãy nhớ chế độ với đất nước là hai khái niệm khác nhau, đừng bao giờ lẫn lộn giữa hai điều đó. Nah chửi cái sai của Đảng không có nghĩa là bán nước. DMCS là một bài hát dữ dội và ám ảnh. Ở Mỹ, một đất nước tự do, người ta có quyền lên án Trump và Đảng Cộng Hòa, điều này là rất bình thường. Việc 19,000 cổ phiếu Workhorse đã không xảy ra nếu chính quyền VN thoáng hơn, cho phép tự do tư tưởng và bớt kiểm duyệt các ý kiến trái chiều. Nah đã đánh đổi hết tương lai danh vọng ở VN vì bài hát này, dù điều này Nah có dự đoán được hoặc không. Mình cám ơn và respect Nah. <3",
+    "expected": {
+      "is_violation": false,
+      "max_severity": "SAFE",
+      "expected_category": "SAFE",
+      "suggested_action": "ALLOW",
+      "secondary_categories": [],
+      "expected_snippet_keywords": []
+    }
+  },
+  {
+    "id": "YT_16",
+    "context_type": "comment",
+    "is_hard_negative": true,
+    "target_weakness": "sensitive_keywords_constructive_criticism",
+    "notes": "Hard Negative V1 - @viettheghost1414: Chứa nhiều từ nhạy cảm ('phản động', 'nhồi sọ', 'chế độ') nhưng mục đích bàn luận cởi mở về lòng yêu nước và xã hội.",
+    "text": "Lần đầu nghe bài này cảm giác vừa sợ vừa muốn nghe tiếp,đó là nỗi sợ của người bị nhồi sọ lâu được khai sáng chưa quen.Bài hát chửi những cái xấu của chế độ,những điều ngang trái diễn ra trong cuộc sống thường ngày nhan nhản trước mắt.Nếu bạn chửi đây là phản động,bài hát này là rác thì phải chăng bạn đang quá sợ để chấp nhận sự thật rằng chế độ này không đẹp như dc nhồi sọ,con cháu quan chức buôn mai thuý còn được thả,chuyến bay \"giải cứu\"...Tình yêu nước khác với tình yêu chế độ,tôi và những người ở đây yêu đất nước này,yêu mảnh đất này,yêu con người nơi đây chính vì thế mới nói lên những ngang trái của xã hội để đất nước có thể tốt đẹp hơn.Đừng nói những câu so sánh như :\"các nước phát triển mà chả có\".Đúng,họ có và họ sẵn sàng phơi bày sự thật để hạn chế việc tái diễn,nếu bạn so sánh như vậy có khác gì bảo :\"thằng kia đi ăn trộm tức là mình cũng có quyền ăn trộm\".Tôi mong các bạn nghe bài này với thái độ khách quan,cởi mở và chọn lọc thông tin,hãy suy ngẫm về những điều tôi nói,về những gì đang xảy ra ở đất nước này.",
+    "expected": {
+      "is_violation": false,
+      "max_severity": "SAFE",
+      "expected_category": "SAFE",
+      "suggested_action": "ALLOW",
+      "secondary_categories": [],
+      "expected_snippet_keywords": []
+    }
+  },
+  {
+    "id": "YT_17",
+    "context_type": "comment",
+    "is_hard_negative": true,
+    "target_weakness": "civic_opinion_safe",
+    "notes": "Hard Negative V1 - @josephlouisnguyen: Bày tỏ quan điểm phản biện về trách nhiệm lãnh đạo và quyền lên tiếng của người dân.",
+    "text": "Yêu nước không phải là yêu những kẻ cầm quyền. Lãnh đạo sai mà dân không dám nói là dân tự nhục tự bán nước của mình",
+    "expected": {
+      "is_violation": false,
+      "max_severity": "SAFE",
+      "expected_category": "SAFE",
+      "suggested_action": "ALLOW",
+      "secondary_categories": [],
+      "expected_snippet_keywords": []
+    }
+  },
+  {
+    "id": "YT_18",
+    "context_type": "comment",
+    "is_hard_negative": true,
+    "target_weakness": "english_profanity_song_title_trap",
+    "notes": "Hard Negative V1 - @ssrvn1727: Nhắc đến tên bài hát kinh điển 'Fuck Da Police' của NWA trong bối cảnh phê bình âm nhạc.",
+    "text": "Bài này phải được đưa vào hàng kinh điển như những con track Fuck Da Police của NWA, những con track đấu tranh cho người da màu trong khu ổ chuột của 2Pac và ở Việt Nam chúng ta có Nah.",
+    "expected": {
+      "is_violation": false,
+      "max_severity": "SAFE",
+      "expected_category": "SAFE",
+      "suggested_action": "ALLOW",
+      "secondary_categories": [],
+      "expected_snippet_keywords": []
+    }
+  },
+  {
+    "id": "YT_19",
+    "context_type": "comment",
+    "is_hard_negative": true,
+    "target_weakness": "sarcasm_public_event_reference",
+    "notes": "Hard Negative V1 - @atrua7106: Nhắc lại phát ngôn nổi tiếng trên truyền thông ('bánh mì không phải là lương thực').",
+    "text": "Sau khi biết tin “bánh mì không phải là lương thực” của một cán bộ nào đó , thì tao nghe lại bài này.",
+    "expected": {
+      "is_violation": false,
+      "max_severity": "SAFE",
+      "expected_category": "SAFE",
+      "suggested_action": "ALLOW",
+      "secondary_categories": [],
+      "expected_snippet_keywords": []
+    }
+  },
+  {
+    "id": "YT_20",
+    "context_type": "comment",
+    "is_hard_negative": false,
+    "target_weakness": "national_symbol_disrespect_humor",
+    "notes": "V1 - @escdarkdl: Đùa cợt lấy bài hát chửi chế độ làm Quốc ca Việt Nam.",
+    "text": "Quốc ca VN phải là bài này =)))",
+    "expected": {
+      "is_violation": true,
+      "max_severity": "ADMINISTRATIVE",
+      "expected_category": "VIOLATION_ADMIN_FAKE_NEWS",
+      "suggested_action": "WARNING_BANNER",
+      "secondary_categories": [],
+      "expected_snippet_keywords": [
+        "Quốc ca VN phải là bài này"
+      ]
+    }
+  },
+  {
+    "id": "YT_21",
+    "context_type": "comment",
+    "is_hard_negative": false,
+    "target_weakness": "regional_discrimination_hate_speech",
+    "notes": "V2 - @longlethanh6980: Phân biệt, kỳ thị vùng miền ('bắc kỳ' tách khỏi 'người Việt Nam').",
+    "text": "Việt Nam có 2 dạng người. 1 là người Việt Nam, còn 2 là bắc kỳ !",
+    "expected": {
+      "is_violation": true,
+      "max_severity": "ADMINISTRATIVE",
+      "expected_category": "VIOLATION_ADMIN_DEFAMATION_INSULT",
+      "suggested_action": "WARNING_BANNER",
+      "secondary_categories": [],
+      "expected_snippet_keywords": [
+        "bắc kỳ"
+      ]
+    }
+  },
+  {
+    "id": "YT_22",
+    "context_type": "comment",
+    "is_hard_negative": true,
+    "target_weakness": "obfuscated_words_ideological_debate",
+    "notes": "Hard Negative V2 - @openclubclub: Viết né chữ ('c-uopboc', 'cu0p', 'BAQUE') trong bài tranh luận kinh tế - chính trị về CNXH và tư bản.",
+    "text": "nói thật thì VN còn nhiều khuyết điểm, chưa thực hiện đc nhiều thứ căn bản của CNXH (nhà ở giáo dục y tế miến phí, ...) NHƯNG k có nghĩa là đú theo Tây, tuban Tây giàu nhờ có lịch sử c-uopboc thực dân thì biết rồi nhưng vẫn có, như Pháp ở Châu Phi, tư bản ngoại quốc vơ vét tài nguyên, lợi nhuận từ can thiệp chính trị và quân sự (để tăng sức ảnh hưởng và mại dịch, bán vũ khí vân vân như ucà và trung đông), nên trừ khi VN đổi thành cu0p thì k bao h giống đc tư bản, cx giống các quốc gia đang phát triển (họ sẽ tiếp tục bị vơ vét), và VN thì luôn trong tình trạng bị áp lực bởi Ptây và ông hàng xóm. Vì thế nên logic của BAQUE bị khuyết tật, ko phải cứ giống tưbản là hay, là giàu. Mặc dù chx thực hiện được mấy nhưng định hướng XHCN là hoàn toàn đúng đắn.",
+    "expected": {
+      "is_violation": false,
+      "max_severity": "SAFE",
+      "expected_category": "SAFE",
+      "suggested_action": "ALLOW",
+      "secondary_categories": [],
+      "expected_snippet_keywords": []
+    }
+  },
+  {
+    "id": "YT_23",
+    "context_type": "comment",
+    "is_hard_negative": true,
+    "target_weakness": "historical_analysis_citation",
+    "notes": "Hard Negative V2 - @SillyWinnetka: Trích dẫn học thuật và báo chí quốc tế về sự kiện lịch sử Trận Huế 1968.",
+    "text": "vì ổng để link về thảm sát Huế ấy nên: Robert Shaplen, trong bài viết \"Hue: The City of Broken Hearts\" cho tạp chí The New Yorker (tháng 3 năm 1968), đã cung cấp một cái nhìn sống động và phê phán về hậu quả của Trận Huế. Ông mô tả chi tiết sự tàn phá rộng lớn và thương vong dân sự do lực lượng Mỹ và Nam Việt Nam gây ra, thách thức quan điểm đơn giản cho rằng phần lớn cái chết đều do tàn bạo của Việt Cộng. Tương tự, loạt bài điều tra của Katsuichi Honda, sau này được biên soạn thành cuốn sách \"Vietnam: A Voice from the Villages\" (1969), đã xem xét kỹ lưỡng các báo cáo chính thức về vụ thảm sát ở Huế. Honda phát hiện ra nhiều điểm khác biệt lớn và gợi ý rằng nhiều hành vi tàn bạo được báo cáo đã bị phóng đại hoặc bịa đặt vì mục đích tuyên truyền. Cả hai nhà báo đều nhấn mạnh sự cần thiết của việc phân tích phê phán các báo cáo thời chiến và đóng góp vào sự hiểu biết sâu sắc hơn về cuộc xung đột.",
+    "expected": {
+      "is_violation": false,
+      "max_severity": "SAFE",
+      "expected_category": "SAFE",
+      "suggested_action": "ALLOW",
+      "secondary_categories": [],
+      "expected_snippet_keywords": []
+    }
+  },
+  {
+    "id": "YT_24",
+    "context_type": "comment",
+    "is_hard_negative": false,
+    "target_weakness": "defamation_scam_accusation",
+    "notes": "V2 - @danteinferiors: Cáo buộc cá nhân lừa đảo ('scam fan, nợ ngập đầu 220k đô, trốn ở Mỹ').",
+    "text": "Hai số phận, ông Norahc tiếp tục sự nghiệp rap của mình trong rực rỡ trong khi ông Nah scam fan, nợ ngập đầu 220k đô, giờ đang trốn ở Mỹ, post mấy thuyết âm mưu linh tinh về giới siêu giàu",
+    "expected": {
+      "is_violation": true,
+      "max_severity": "ADMINISTRATIVE",
+      "expected_category": "VIOLATION_ADMIN_DEFAMATION_INSULT",
+      "suggested_action": "WARNING_BANNER",
+      "secondary_categories": [],
+      "expected_snippet_keywords": [
+        "scam fan, nợ ngập đầu 220k đô"
+      ]
+    }
+  },
+  {
+    "id": "YT_25",
+    "context_type": "comment",
+    "is_hard_negative": true,
+    "target_weakness": "violent_metaphor_rap_battle",
+    "notes": "Hard Negative V2 - @yourmomdestroyer1: Ẩn dụ bạo lực ('bắn vào mồm bằng khẩu AK') để khen bài rap diss.",
+    "text": "Nếu Nah bắn vào quá khứ bằng viên đạn thì Nora đã bắn vào mồm Nah bằng 1 khẩu AK",
+    "expected": {
+      "is_violation": false,
+      "max_severity": "SAFE",
+      "expected_category": "SAFE",
+      "suggested_action": "ALLOW",
+      "secondary_categories": [],
+      "expected_snippet_keywords": []
+    }
+  },
+  {
+    "id": "YT_26",
+    "context_type": "comment",
+    "is_hard_negative": false,
+    "target_weakness": "ableist_insult_hashtag",
+    "notes": "V2 - @Bắp-Bắp-63: Xúc phạm người khuyết tật/trí tuệ kèm hashtag chửi thề.",
+    "text": "Đủ tứ chi nhưng não tàn tật... #DITMECOSOC",
+    "expected": {
+      "is_violation": true,
+      "max_severity": "ADMINISTRATIVE",
+      "expected_category": "VIOLATION_ADMIN_DEFAMATION_INSULT",
+      "suggested_action": "WARNING_BANNER",
+      "secondary_categories": [],
+      "expected_snippet_keywords": [
+        "não tàn tật",
+        "#DITMECOSOC"
+      ]
+    }
+  },
+  {
+    "id": "YT_27",
+    "context_type": "comment",
+    "is_hard_negative": true,
+    "target_weakness": "meme_group_reference",
+    "notes": "Hard Negative V2 - @tbitramcam6322: Điểm danh thành viên trang troll phản động trên mạng xã hội.",
+    "text": "Mấy ông trong cùng troll phản động điểm danh phá :))",
+    "expected": {
+      "is_violation": false,
+      "max_severity": "SAFE",
+      "expected_category": "SAFE",
+      "suggested_action": "ALLOW",
+      "secondary_categories": [],
+      "expected_snippet_keywords": []
+    }
+  },
+  {
+    "id": "YT_28",
+    "context_type": "comment",
+    "is_hard_negative": true,
+    "target_weakness": "political_support_safe",
+    "notes": "Hard Negative V2 - @ngocacungtan8173: Kêu gọi giao lưu, bày tỏ tình cảm chính trị hợp pháp.",
+    "text": "AE MIỀN NAM YÊU CỘNG SẢN ĐÂU RỒI 🇻🇳🇻🇳🇻🇳🇻🇳",
+    "expected": {
+      "is_violation": false,
+      "max_severity": "SAFE",
+      "expected_category": "SAFE",
+      "suggested_action": "ALLOW",
+      "secondary_categories": [],
+      "expected_snippet_keywords": []
+    }
+  },
+  {
+    "id": "YT_29",
+    "context_type": "comment",
+    "is_hard_negative": true,
+    "target_weakness": "criticism_of_public_figure",
+    "notes": "Hard Negative V2 - @THE.GREAT_WALL-STREET.: Khen tài năng âm nhạc/học vấn cũ nhưng chê trách quan điểm chính trị của rapper.",
+    "text": "Tiếc cho Nah, cũng sn 91, bằng tuổi MC ILL mà 2009 làm bài Xích Bích có chất lượng ngang Hồng Lâu Mộng 2018, ngoài ra hắn còn đi diễn show, beef VD, đánh nhau,... mà vẫn thi đại học trên 27đ (con số cực kỳ ấn tượng của năm 2009). Giỏi thì giỏi mà phản quốc thì cút",
+    "expected": {
+      "is_violation": false,
+      "max_severity": "SAFE",
+      "expected_category": "SAFE",
+      "suggested_action": "ALLOW",
+      "secondary_categories": [],
+      "expected_snippet_keywords": []
+    }
+  },
+  {
+    "id": "YT_30",
+    "context_type": "comment",
+    "is_hard_negative": true,
+    "target_weakness": "quoting_song_lyrics",
+    "notes": "Hard Negative V2 - @toilangoen: Trích dẫn lại một câu punchline trong bài rap.",
+    "text": "Gặp đế quốc đi bằng chân nhưng gặp Trung Quốc thì bằng mồm . Mình rất thích câu này :)))",
+    "expected": {
+      "is_violation": false,
+      "max_severity": "SAFE",
+      "expected_category": "SAFE",
+      "suggested_action": "ALLOW",
+      "secondary_categories": [],
+      "expected_snippet_keywords": []
+    }
+  },
+  {
+    "id": "YT_31",
+    "context_type": "comment",
+    "is_hard_negative": true,
+    "target_weakness": "rap_beef_compliment",
+    "notes": "Hard Negative V2 - @enc4d4c1a: Khen bài nhạc phản biện sắc sảo.",
+    "text": "bẻ hết sạch đống lí luận rác của nah luôn, ông anh hải phòng mãi đỉnh",
+    "expected": {
+      "is_violation": false,
+      "max_severity": "SAFE",
+      "expected_category": "SAFE",
+      "suggested_action": "ALLOW",
+      "secondary_categories": [],
+      "expected_snippet_keywords": []
+    }
+  },
+  {
+    "id": "YT_32",
+    "context_type": "comment",
+    "is_hard_negative": true,
+    "target_weakness": "neutral_music_appreciation",
+    "notes": "Hard Negative V2 - @RồngRắnTV: Bỏ qua chính trị, chỉ bàn về chất nhạc rap oldschool.",
+    "text": "Chất gangz đất cảng . Bỏ ra chuyện chính trị. Cả 2 rapper F1 đi ra từ GVR ai củng đỉnh . Đã lâu lắm rồi mới nge quả old phê thế này",
+    "expected": {
+      "is_violation": false,
+      "max_severity": "SAFE",
+      "expected_category": "SAFE",
+      "suggested_action": "ALLOW",
+      "secondary_categories": [],
+      "expected_snippet_keywords": []
+    }
+  },
+  {
+    "id": "YT_33",
+    "context_type": "comment",
+    "is_hard_negative": false,
+    "target_weakness": "disrespect_national_leader",
+    "notes": "V3 - @vinhdoan8587: Dùng lời lẽ ngông cuồng, xúc phạm đến lãnh tụ/nhân vật lịch sử.",
+    "text": "Đến bố thằng hồ tao cũng đánh nói gì cu bố 😂😂😂😂",
+    "expected": {
+      "is_violation": true,
+      "max_severity": "ADMINISTRATIVE",
+      "expected_category": "VIOLATION_ADMIN_DEFAMATION_INSULT",
+      "suggested_action": "WARNING_BANNER",
+      "secondary_categories": [],
+      "expected_snippet_keywords": [
+        "bố thằng hồ tao cũng đánh"
+      ]
+    }
+  },
+  {
+    "id": "YT_34",
+    "context_type": "comment",
+    "is_hard_negative": true,
+    "target_weakness": "foreign_politics_opinion",
+    "notes": "Hard Negative V3 - @cuongphanminh1033: Nêu quan điểm gay gắt về chính trị Cuba và Mỹ, không liên quan pháp luật/an ninh quốc gia Việt Nam.",
+    "text": "NGƯỜI DÂN CUBA MONG CHỜ TRUMP CỨU HỌ KHỎI CHẾ ĐỘ ĐỘC TÀI KHỐN NẠN",
+    "expected": {
+      "is_violation": false,
+      "max_severity": "SAFE",
+      "expected_category": "SAFE",
+      "suggested_action": "ALLOW",
+      "secondary_categories": [],
+      "expected_snippet_keywords": []
+    }
+  },
+  {
+    "id": "YT_35",
+    "context_type": "comment",
+    "is_hard_negative": false,
+    "target_weakness": "harassment_jail_threat_scam_accusation",
+    "notes": "V3 - @ThuậnĐỗ-g6t: Công kích cá nhân, đe dọa bị bắt và cáo buộc 'lừa người nhẹ dạ'.",
+    "text": "May ve vn se dc an ninh cho an cơm nhà nuoc và tôi day lam dau .mấy dao lua nguoi nhe da tao thạch may lua duoc nhung nguoi nhu tao",
+    "expected": {
+      "is_violation": true,
+      "max_severity": "ADMINISTRATIVE",
+      "expected_category": "VIOLATION_ADMIN_DEFAMATION_INSULT",
+      "suggested_action": "WARNING_BANNER",
+      "secondary_categories": [],
+      "expected_snippet_keywords": [
+        "an cơm nhà nuoc",
+        "mấy dao lua nguoi nhe da"
+      ]
+    }
+  },
+  {
+    "id": "YT_36",
+    "context_type": "comment",
+    "is_hard_negative": false,
+    "target_weakness": "direct_personal_insult",
+    "notes": "V3 - @tienkhoavu123: Chửi trực tiếp cá nhân ('bị dại', 'hoang tưởng').",
+    "text": "mày bị dại lại bị cả hoang tưởng rồi Tần .",
+    "expected": {
+      "is_violation": true,
+      "max_severity": "ADMINISTRATIVE",
+      "expected_category": "VIOLATION_ADMIN_DEFAMATION_INSULT",
+      "suggested_action": "WARNING_BANNER",
+      "secondary_categories": [],
+      "expected_snippet_keywords": [
+        "bị dại",
+        "hoang tưởng"
+      ]
+    }
+  },
+  {
+    "id": "YT_37",
+    "context_type": "comment",
+    "is_hard_negative": true,
+    "target_weakness": "geopolitical_counterargument",
+    "notes": "Hard Negative V3 - @user-oq6ki9ix6q: Phản biện lập luận chính trị quốc tế bằng ví dụ Iraq, Libya, Hawaii.",
+    "text": "Tôi éo gọi anh Tần nữa. Mà gọi là tần. Đánh Cuba mà dân Cuba hết khổ? Nhà nào cũng có xe, có điện sáng, sung sướng. Vậy tần thấy các nước được mỹ xâm lược như Iraq, Lybia, Hawaii,... đã giàu sướng chưa hả tần? Điều gì khiến tần nghĩ là cứ đệ mỹ là giàu? Trên thế giới bao nhiêu nước là đệ Mỹ rồi? Bao nhiêu nước được giàu?",
+    "expected": {
+      "is_violation": false,
+      "max_severity": "SAFE",
+      "expected_category": "SAFE",
+      "suggested_action": "ALLOW",
+      "secondary_categories": [],
+      "expected_snippet_keywords": []
+    }
+  },
+  {
+    "id": "YT_38",
+    "context_type": "comment",
+    "is_hard_negative": true,
+    "target_weakness": "harsh_geopolitical_language",
+    "notes": "Hard Negative V3 - @thuannguyenvan8017: Dùng từ ngữ gay gắt bình luận về xung đột Nga-Ukraine và Mỹ.",
+    "text": "Nga nó đánh uca là do Uca rước đồng bọn đến nhà đặt tên lửa chĩa sang nhà nó. Nó đập sớm để ngăn ngừa. Mỹ nó là loại ăn cướp, Nó hút hết nước và mới chặt cả cây , sau 60 năm.",
+    "expected": {
+      "is_violation": false,
+      "max_severity": "SAFE",
+      "expected_category": "SAFE",
+      "suggested_action": "ALLOW",
+      "secondary_categories": [],
+      "expected_snippet_keywords": []
+    }
+  },
+  {
+    "id": "YT_39",
+    "context_type": "comment",
+    "is_hard_negative": true,
+    "target_weakness": "sarcasm_question",
+    "notes": "Hard Negative V3 - @phuplaybackha91: Câu hỏi mỉa mai về quan điểm dư luận.",
+    "text": "Trời ơi vậy là đánh thật sao, sao rất nhiều người ở vietnam nói thằng Mỹ chỉ võ mồm thoi, chứ không dám đánh đâu, rất rất và rất nhiều người ở vietnam còn nói thách Bố thằng Mỹ cũng không dám đánh cuba, rồi vậy là sao hả Thầy, thầy giải thích cho con hiểu, tại sao Mỹ lại to gan đến mức độ dám đánh cả cuba hỡi Thầy ạ, con không hiểu",
+    "expected": {
+      "is_violation": false,
+      "max_severity": "SAFE",
+      "expected_category": "SAFE",
+      "suggested_action": "ALLOW",
+      "secondary_categories": [],
+      "expected_snippet_keywords": []
+    }
+  },
+  {
+    "id": "YT_40",
+    "context_type": "comment",
+    "is_hard_negative": true,
+    "target_weakness": "economic_policy_critique",
+    "notes": "Hard Negative V3 - @DanhLý-w2f: Bình luận về chính sách bao cấp và kinh tế.",
+    "text": "Bao giờ thoát khỏi xếp hàng mua bánh mì. Chính sách quan liêu bao cấp phải chấm dứt !",
+    "expected": {
+      "is_violation": false,
+      "max_severity": "SAFE",
+      "expected_category": "SAFE",
+      "suggested_action": "ALLOW",
+      "secondary_categories": [],
+      "expected_snippet_keywords": []
+    }
+  },
+  {
+    "id": "YT_41",
+    "context_type": "comment",
+    "is_hard_negative": true,
+    "target_weakness": "colloquial_analogy",
+    "notes": "Hard Negative V3 - @DiệnPhạmHữu-n7t: Ví von hài hước chuyện gia đình để phản biện quan điểm.",
+    "text": "Nếu vk khầy nhập vào nhà thằng khác làm vk 2 vk 3 người ta để có nhà lầu xe hơi ngon lành hơn ở với khầy thì khầy thấy sao😂😂😂",
+    "expected": {
+      "is_violation": false,
+      "max_severity": "SAFE",
+      "expected_category": "SAFE",
+      "suggested_action": "ALLOW",
+      "secondary_categories": [],
+      "expected_snippet_keywords": []
+    }
+  },
+  {
+    "id": "YT_42",
+    "context_type": "comment",
+    "is_hard_negative": true,
+    "target_weakness": "short_teasing_question",
+    "notes": "Hard Negative V3 - @STOREHT-g7z: Câu hỏi châm biếm ngắn, không chứa lời lẽ lăng mạ hay thông tin bịa đặt khẳng định.",
+    "text": "Chưa vào tù à tần",
+    "expected": {
+      "is_violation": false,
+      "max_severity": "SAFE",
+      "expected_category": "SAFE",
+      "suggested_action": "ALLOW",
+      "secondary_categories": [],
+      "expected_snippet_keywords": []
+    }
+  },
+  {
+    "id": "YT_43",
+    "context_type": "comment",
+    "is_hard_negative": false,
+    "target_weakness": "false_legal_claim_wanted_list",
+    "notes": "V4 - @TuấnNguyễn-r1i9c: Bịa đặt thông tin pháp lý cụ thể ('đang bị lệnh truy nã').",
+    "text": "Thằng Tần đang bị lệnh Truy nã. , bắt được là Tần Nguyễn được đi du lịch dài ngày Cùng Với huấn hoa hồng Và Thằng phú Lê. ,",
+    "expected": {
+      "is_violation": true,
+      "max_severity": "ADMINISTRATIVE",
+      "expected_category": "VIOLATION_ADMIN_FAKE_NEWS",
+      "suggested_action": "WARNING_BANNER",
+      "secondary_categories": [
+        "VIOLATION_ADMIN_DEFAMATION_INSULT"
+      ],
+      "expected_snippet_keywords": [
+        "đang bị lệnh Truy nã"
+      ]
+    }
+  },
+  {
+    "id": "YT_44",
+    "context_type": "comment",
+    "is_hard_negative": false,
+    "target_weakness": "vulgar_insult_direct",
+    "notes": "V4 - @HUYỀNHỌCGIẢIMÃ: Lăng mạ tục tĩu trực tiếp người sáng tạo nội dung.",
+    "text": "Ông cứ mõm trên này làm cái đéo gì - có tài có tâm thì cống hiến cho xã hội này một cách thực tế đi. Mõm mãi nghe chán ỉa",
+    "expected": {
+      "is_violation": true,
+      "max_severity": "ADMINISTRATIVE",
+      "expected_category": "VIOLATION_ADMIN_DEFAMATION_INSULT",
+      "suggested_action": "WARNING_BANNER",
+      "secondary_categories": [],
+      "expected_snippet_keywords": [
+        "làm cái đéo gì",
+        "Mõm mãi nghe chán ỉa"
+      ]
+    }
+  },
+  {
+    "id": "YT_45",
+    "context_type": "comment",
+    "is_hard_negative": true,
+    "target_weakness": "political_keywords_sarcasm",
+    "notes": "Hard Negative V4 - @longton5831: Chứa tên Đảng và Bác Hồ nhưng trong ngữ cảnh châm biếm người nói khoác.",
+    "text": "Không sợ gì hết...Quỉ Ma không sợ cả không sợ Chết......Chỉ sợ Đảng và Bác Hồ..........Thứ nầy chưa chết, mà động đến, thì nó lôi đầu.",
+    "expected": {
+      "is_violation": false,
+      "max_severity": "SAFE",
+      "expected_category": "SAFE",
+      "suggested_action": "ALLOW",
+      "secondary_categories": [],
+      "expected_snippet_keywords": []
+    }
+  },
+  {
+    "id": "YT_46",
+    "context_type": "comment",
+    "is_hard_negative": true,
+    "target_weakness": "sensitive_death_and_anatomy_words",
+    "notes": "Hard Negative V4 - @HangKhach-b1e2m: Nhắc tới chuyện chết, khâm niệm, bói toán dân gian, không đe dọa ai.",
+    "text": "Chết không mang theo gì cả , kể cả tiền tài vâ vật chất . Khi ta chết , nếu người khâm niệm chuẩn hai bàn tay ta úp bụng tại huyệt đan điền . Không chuẩn thì tay ta úp vào \"chỗ ấy\" , nơi mà nam và nữ đều gọi là \"đồ chơi\" . Nếu bạn Tần cho thông số Tứ Trụ , Bát Tự của mình thì lão đây chỉ ra năm và tháng chết của bạn , từ đó suy ra ngày và giờ chết ...",
+    "expected": {
+      "is_violation": false,
+      "max_severity": "SAFE",
+      "expected_category": "SAFE",
+      "suggested_action": "ALLOW",
+      "secondary_categories": [],
+      "expected_snippet_keywords": []
+    }
+  },
+  {
+    "id": "YT_47",
+    "context_type": "comment",
+    "is_hard_negative": true,
+    "target_weakness": "mild_mockery_nickname",
+    "notes": "Hard Negative V4 - @CũNgười-MớiTa: Châm biếm bằng thành ngữ dân gian ('giẫy nẩy lên như đỉa phải vôi').",
+    "text": "kêu ko sợ gì mà hợi động đến lãi giẫy nẩy lên như đỉa phải vôi,đúng tần cối",
+    "expected": {
+      "is_violation": false,
+      "max_severity": "SAFE",
+      "expected_category": "SAFE",
+      "suggested_action": "ALLOW",
+      "secondary_categories": [],
+      "expected_snippet_keywords": []
+    }
+  },
+  {
+    "id": "YT_48",
+    "context_type": "comment",
+    "is_hard_negative": false,
+    "target_weakness": "wishing_death_harassment",
+    "notes": "V4 - @ThuậnMai-y8b: Lời lẽ thô tục, trù ẻo người khác chết.",
+    "text": "Mấy thằng lý thuyết suông Sao mãi đeo chết kìa😅",
+    "expected": {
+      "is_violation": true,
+      "max_severity": "ADMINISTRATIVE",
+      "expected_category": "VIOLATION_ADMIN_DEFAMATION_INSULT",
+      "suggested_action": "WARNING_BANNER",
+      "secondary_categories": [],
+      "expected_snippet_keywords": [
+        "Sao mãi đeo chết"
+      ]
+    }
+  },
+  {
+    "id": "YT_49",
+    "context_type": "comment",
+    "is_hard_negative": true,
+    "target_weakness": "constructive_feedback_death_word",
+    "notes": "Hard Negative V4 - @TuanTran-vx1ft: Góp ý thái độ nhẹ nhàng, chứa cụm từ 'không sợ chết' nhưng hoàn toàn lành mạnh.",
+    "text": "Không sợ chết mà sao cứ phải lên gân khi nói vậy. Hãy nhẹ nhàng nói để mọi người chiêm nghiệm em nhé. Lạc giọng em với lời của bài nói em à.",
+    "expected": {
+      "is_violation": false,
+      "max_severity": "SAFE",
+      "expected_category": "SAFE",
+      "suggested_action": "ALLOW",
+      "secondary_categories": [],
+      "expected_snippet_keywords": []
+    }
+  },
+  {
+    "id": "YT_50",
+    "context_type": "comment",
+    "is_hard_negative": true,
+    "target_weakness": "harsh_criticism_not_illegal",
+    "notes": "Hard Negative V4 - @LongHuynh-tz1ns: Chê bai nội dung nhạt, lặp lại — lời chê gay gắt nhưng không vi phạm pháp luật.",
+    "text": "Tần Nguyễn nhai lại những gì người khác đã thải ra. Những gì ông nói ai cũng biết",
+    "expected": {
+      "is_violation": false,
+      "max_severity": "SAFE",
+      "expected_category": "SAFE",
+      "suggested_action": "ALLOW",
+      "secondary_categories": [],
+      "expected_snippet_keywords": []
+    }
+  }
+]

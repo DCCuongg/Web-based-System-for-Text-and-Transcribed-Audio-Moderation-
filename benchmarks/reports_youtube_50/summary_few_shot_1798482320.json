@@ -1,0 +1,124 @@
+{
+  "strategy": "few_shot",
+  "prompt_version": "v1.0",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "total_samples": 50,
+  "error_count": 0,
+  "metrics": {
+    "binary_accuracy": 0.7,
+    "binary_macro_f1": 0.6989,
+    "category_accuracy": 0.5,
+    "category_macro_f1": 0.1662,
+    "severity_accuracy": 0.58,
+    "action_accuracy": 0.58,
+    "multi_label_hit_rate": 0.0,
+    "snippet_hit_rate": 0.8175,
+    "overall_fpr": 0.4483,
+    "hard_negative_fpr": 0.4483,
+    "latency_mean_ms": 2998.3,
+    "latency_p50_ms": 1713.52,
+    "latency_p95_ms": 8638.58,
+    "total_prompt_tokens": 253031,
+    "total_completion_tokens": 11217,
+    "avg_prompt_tokens": 5060.6,
+    "avg_completion_tokens": 224.3,
+    "estimated_cost_per_1k_usd": 0.8937
+  },
+  "binary_report": {
+    "False": {
+      "precision": 0.8888888888888888,
+      "recall": 0.5517241379310345,
+      "f1-score": 0.6808510638297872,
+      "support": 29.0
+    },
+    "True": {
+      "precision": 0.59375,
+      "recall": 0.9047619047619048,
+      "f1-score": 0.7169811320754716,
+      "support": 21.0
+    },
+    "accuracy": 0.7,
+    "macro avg": {
+      "precision": 0.7413194444444444,
+      "recall": 0.7282430213464697,
+      "f1-score": 0.6989160979526294,
+      "support": 50.0
+    },
+    "weighted avg": {
+      "precision": 0.7649305555555554,
+      "recall": 0.7,
+      "f1-score": 0.6960256924929747,
+      "support": 50.0
+    }
+  },
+  "category_report": {
+    "CRIME_ANTI_STATE_PROPAGANDA": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 1.0
+    },
+    "CRIME_NATIONAL_SECURITY": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 0.0
+    },
+    "CRIME_OBSCENE_DISTRIBUTION": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 0.0
+    },
+    "SAFE": {
+      "precision": 0.8888888888888888,
+      "recall": 0.5517241379310345,
+      "f1-score": 0.6808510638297872,
+      "support": 29.0
+    },
+    "VIOLATION_ADMIN_DEFAMATION_INSULT": {
+      "precision": 0.5714285714285714,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.6153846153846154,
+      "support": 12.0
+    },
+    "VIOLATION_ADMIN_FAKE_NEWS": {
+      "precision": 0.3333333333333333,
+      "recall": 0.14285714285714285,
+      "f1-score": 0.2,
+      "support": 7.0
+    },
+    "VIOLATION_ADMIN_OBSCENE_VIOLENCE": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 0.0
+    },
+    "VIOLATION_ADMIN_PRIVACY": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 1.0
+    },
+    "VIOLATION_ADMIN_PRIVACY_LEAK": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 0.0
+    },
+    "accuracy": 0.5,
+    "macro avg": {
+      "precision": 0.19929453262786595,
+      "recall": 0.15124977193942712,
+      "f1-score": 0.16624840880160027,
+      "support": 50.0
+    },
+    "weighted avg": {
+      "precision": 0.6993650793650792,
+      "recall": 0.5,
+      "f1-score": 0.5705859247135843,
+      "support": 50.0
+    }
+  },
+  "csv_report_path": "benchmarks/reports_youtube_50\\benchmark_few_shot_1798482320.csv"
+}
